@@ -1,5 +1,3 @@
-![Software Engineer – K. M. Mostakim](https://media-exp1.licdn.com/dms/image/C5103AQHVEIZuSoM7pQ/profile-displayphoto-shrink_200_200/0/1580541188488?e=1635984000&v=beta&t=AInNJoMqk8RNI8FIrh1hpvBbvkG2X3XYX9FKGchWew8)
-
 # 👋 Hi there, I'm K. M. Mostakim
 ### 💻 Software Engineer | Laravel Developer | JavaScript Enthusiast
 
@@ -66,7 +64,3 @@ I love solving real-world problems and turning ideas into reality through code. 
 [![Facebook](https://img.shields.io/badge/Facebook-1877f2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/k.m.mostakim.143801/)
 
 📧 **Email:** mimrzs2013@gmail.com
-
----
-
-![Profile views](https://gpvc.arturio.dev/Mostakim15)
